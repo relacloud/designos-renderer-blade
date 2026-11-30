@@ -8,7 +8,7 @@
 composer require designos/renderer-blade
 ```
 
-Laravel discovers `RendererBladeServiceProvider` automatically. The package is published from this repository through Packagist; release versions are Git tags such as `v0.1.0`.
+Laravel discovers `RendererBladeServiceProvider` automatically. The package is published from this repository through Packagist; release versions are Git tags such as `v0.3.0`.
 
 ## Use
 
